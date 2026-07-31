@@ -124,7 +124,7 @@ Contribuições são bem-vindas! Veja como participar:
 | [Alexandre Mitsuru Nikaitow](https://github.com/alemiti7) | Desenvolvimento Inicial |
 | [Luis Carlos](https://github.com/luismelloleite) | Colaborador Técnico |
 
-<img width="200" height="25" src="https://github.com/user-attachments/assets/24f29379-c0af-4510-8a2a-f033c4d61f37" />
+Para bugs e sugestões: [alemiti@gmail.com](mailto:alemiti@gmail.com)
 
 
 
