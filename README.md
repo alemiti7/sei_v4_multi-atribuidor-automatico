@@ -32,7 +32,7 @@ Antes de executar o script, certifique-se de ter instalado:
 
 1.  Instale as bibliotecas externas necessárias:
     ```bash
-    pip install playwright python-dotenv
+    pip install -r requirements.txt
     ```
 
 2.  Instale o navegador (Chromium) utilizado pelo Playwright:
@@ -40,7 +40,10 @@ Antes de executar o script, certifique-se de ter instalado:
     playwright install chromium
     ```
 
-3.  Configure o arquivo `.env` na raiz do projeto com suas credenciais:
+3.  Copie o arquivo `.env.example` para `.env` na raiz do projeto e preencha suas credenciais:
+    ```bash
+    cp .env.example .env
+    ```
     ```env
     SEI_URL=https://seu-link-do-sei.gov.br
     USERNAME=seu_usuario
@@ -92,7 +95,7 @@ O script realiza as seguintes operações:
    - Realiza a atribuição conforme configurado
 4. Navega para a próxima página até atingir a última
 5. Gera um relatório das atribuições realizadas
-6. Realiza logout do sistema
+6. Encerra o navegador (sem logout explícito no SEI), mesmo em caso de erro
 
 
 ## 📊 Logs e Monitoramento
@@ -132,4 +135,4 @@ Para bugs e sugestões: [alemiti@gmail.com](mailto:alemiti@gmail.com)
 
 ## 📄 Licença
 
-Este projeto está sob a licença MIT — veja o arquivo [LICENSE.md](LICENSE.md) para detalhes.
+Este projeto está sob a licença MIT — veja o arquivo [LICENSE](LICENSE) para detalhes.
