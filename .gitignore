@@ -1,0 +1,4 @@
+.env
+script_log.log
+__pycache__/
+.venv/
